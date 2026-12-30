@@ -1,0 +1,39 @@
+/* Colours */
+:root{--orange:#c2510c;--cream:#fff7ea;--brown:#3b2214;--green:#3f7d3a}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{font:400 .95rem/1.6 Poppins,sans-serif;background:var(--cream);color:var(--brown)}
+h1,h2,h3,.logo{font-family:'Playfair Display',serif;line-height:1.2}
+h1{font-size:clamp(2.2rem,6vw,4rem)}h2{font-size:2rem;margin-bottom:1.2rem}
+a{color:inherit;text-decoration:none}img{max-width:100%;display:block}
+/* Header */
+header{position:sticky;top:0;z-index:5;background:#fff;display:flex;align-items:center;gap:1rem;padding:.7rem 4%;box-shadow:0 3px 14px #0001}
+.logo{display:flex;align-items:center;gap:.5rem;font-size:1.25rem;margin-right:auto}.logo img{width:36px}
+nav{display:flex;gap:1.1rem}nav a:hover{color:var(--orange)}
+header button{background:none;border:0;font-size:1.1rem;color:inherit;cursor:pointer}#burger{display:none}
+section{max-width:1150px;margin:auto;padding:3.5rem 4%}
+.hero{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:center}
+.hero img{border-radius:45% 45% 24px 24px;border:10px solid #fff;box-shadow:18px 18px 0 var(--green)}
+form{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1rem}
+input:not([type=checkbox]),select,textarea{font:inherit;padding:.7rem;border:1px solid #d9c6ae;border-radius:10px;background:#fff;color:inherit;min-width:0;max-width:100%}
+.btn{font:600 .9rem Poppins,sans-serif;background:var(--orange);color:#fff;border:0;border-radius:30px;padding:.65rem 1.2rem;cursor:pointer;transition:transform .2s}
+.btn:hover{transform:translateY(-2px)}.btn.green{background:var(--green)}
+/* Grids and cards */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(250px,100%),1fr));gap:1.3rem}
+.grid.small{grid-template-columns:repeat(auto-fill,minmax(150px,1fr))}
+.box{background:#fff;border-radius:18px;padding:1.2rem;box-shadow:0 8px 22px #3b221414}
+.card{padding:0;overflow:hidden;position:relative;transition:transform .25s}.card:hover{transform:translateY(-6px)}
+.card div{padding:1rem}.card img,.tile img{width:100%;aspect-ratio:3/2;object-fit:cover}
+.heart{position:absolute;top:10px;right:10px;width:40px;height:40px;border-radius:50%;border:0;background:#fff;color:#bbb;cursor:pointer}.heart.on{color:#d62839}
+.tile{border:0;font:600 .9rem Poppins,sans-serif;color:inherit;background:#fff;border-radius:16px;overflow:hidden;cursor:pointer;padding-bottom:.6rem}.tile:hover{background:#ffe3c2}
+.filters{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.3rem}
+#contactForm{flex-direction:column;max-width:560px}
+footer{background:var(--brown);color:#fff;text-align:center;padding:2.5rem 4%}footer .logo{justify-content:center;margin:0 0 .8rem}footer form{justify-content:center}
+.social{display:flex;gap:1.2rem;justify-content:center;font-size:1.4rem;margin:.8rem}
+/* Recipe details and cooking mode */
+dialog{margin:auto;width:min(720px,94vw);max-height:92vh;border:0;border-radius:20px;padding:1.4rem;background:var(--cream);color:inherit}
+dialog::backdrop{background:#000a}dialog>img{width:100%;height:260px;object-fit:cover;border-radius:14px}
+dialog h3{margin:1.2rem 0 .5rem}label{display:block}input:checked+span{text-decoration:line-through;opacity:.6}
+progress{width:100%;accent-color:var(--green)}.clock{font-size:2.6rem;font-weight:600}.row{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin:.8rem 0}
+@media(max-width:950px){#burger{display:block}nav{display:none;position:absolute;top:100%;left:0;right:0;background:#fff;flex-direction:column;padding:1rem 4%}nav.open{display:flex}}
+@media(max-width:700px){.hero{grid-template-columns:1fr}.logo{font-size:1rem}header{gap:.7rem}}
